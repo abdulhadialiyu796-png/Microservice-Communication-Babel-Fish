@@ -5,9 +5,13 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.eventual-consistency-patience-trainer]
+path = "contracts/eventual-consistency-patience-trainer.clar"
+epoch = "latest"
+
+[contracts.distributed-transaction-apologizer]
+path = "contracts/distributed-transaction-apologizer.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
